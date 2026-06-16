@@ -1,0 +1,36 @@
+[
+  {
+    "paper_title": "Visualizing large knowledge graphs: A performance analysis",
+    "paper_id": "R1644036",
+    "contributions": [
+      {
+        "Approach family": "Large-scale knowledge graph visualization",
+        "Approach type": "Big data processing pipeline for graph building",
+        "Evaluation metrics": "runtime",
+        "Export format": "SVG",
+        "Input data type": [
+          "RDF",
+          "SPARQL"
+        ],
+        "Knowledge Graph Type": "Large Knowledge Graphs",
+        "Output type": "Node-link graph layouts for large knowledge graphs",
+        "Relevance for ORKG": "Medium",
+        "algorithm": "Distributed Fruchterman–Reingold",
+        "description": "Description and performance evaluation of a big-data architecture (Spark pipeline) for large-scale KG visualization, including distributed layout computation",
+        "evaluation method": "comparison of alternative implementations and configurations",
+        "input method": "SPARQL SELECT queries",
+        "interactionType": "none",
+        "knowledge graph used for visualization": "Real-world and synthetic KGs",
+        "limitation": [
+          "Focus on backend performance without user studies",
+          "specific to Spark-based batch pipelines",
+          "no interaction design"
+        ],
+        "method": "Node-link diagrams",
+        "research problem": "Knowledge graph visualization for scholarly data exploration",
+        "result key-insight": "Distributed implementations of graph building, metric calculation, and layout in Spark can efficiently handle very large KGs even without partitioning or incremental strategies",
+        "used LLM": "0"
+      }
+    ]
+  }
+]

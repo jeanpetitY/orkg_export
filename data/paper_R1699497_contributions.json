@@ -1,0 +1,26 @@
+[
+  {
+    "paper_title": "Calcium and fibre supplementation in prevention of colorectal adenoma recurrence: a randomised intervention trial. European Cancer Prevention Organisation Study Group.",
+    "paper_id": "R1699497",
+    "contributions": [
+      {
+        "Study population": "European patients with a history of colorectal adenomas",
+        "biomarkers": "relapse rate",
+        "causes": "Genetic predisposition, diet high in fat/red meat, low in fiber, sedentary lifestyle, smoking",
+        "description": "benign precancerous tumors of the colon",
+        "disease name": "Colorectal adenoma",
+        "food component": "elemental calcium and psyllium husks",
+        "geographical area": "Multicenter study conducted in several European countries",
+        "has outcome": "Neither calcium, nor fiber, nor the combination of the two has shown a significant effect on reducing the recurrence of colorectal adenomas.",
+        "has symptom": "rectal bleeding, abdominal pain",
+        "material": "gluconolactate and calcium carbonate (2 g of elemental calcium per day); fiber (3 to 5 g of ispaghula husks)",
+        "mechanism of action": "Calcium binds bile acids and fatty acids in the intestinal lumen (reducing their irritating effect on the epithelium); fiber increases stool volume and reduces transit time.",
+        "medical treatment": "Endoscopic resection (polypectomy)",
+        "method": "Randomized, double-blind, placebo-controlled trial",
+        "research problem": "Evaluation of the effect of dietary calcium and fiber supplementation on the recurrence of adenomas",
+        "result": "Calcium and fiber supplementation has been associated with a modest, but not significant, reduction in the risk of adenoma recurrence.",
+        "type of diet": "Oral supplementation with 2 g of elemental calcium and fiber, 3 to 5 g of psyllium husks per day"
+      }
+    ]
+  }
+]
