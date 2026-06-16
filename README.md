@@ -76,7 +76,8 @@ https://docs.astral.sh/uv/getting-started/installation/
 From the project directory:
 
 ```bash
-cd /home/jean-dev/Desktop/Project/Python/export_contribution
+git clone https://github.com/jeanpetitY/orkg_export
+cd orkg_export
 ```
 
 Install Python `3.14` if needed:
@@ -98,14 +99,20 @@ dependencies declared in `pyproject.toml`.
 
 The project works without a `.env` file, using these default values:
 
-```txt
+```env
 API_HOST=0.0.0.0
 API_PORT=8003
 ORKG_API_ENDPOINT=https://orkg.org/api
 ORKG_SPARQL_ENDPOINT=https://orkg.org/triplestore
 ```
 
-To override a value, create a `.env` file at the project root:
+To override a value, copy the example environment file:
+
+```bash
+cp .example.env .env
+```
+
+Then edit `.env`:
 
 ```env
 API_HOST=127.0.0.1
